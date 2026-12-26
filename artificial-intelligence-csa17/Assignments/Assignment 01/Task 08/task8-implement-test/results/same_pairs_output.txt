@@ -1,0 +1,2 @@
+100,000 junctions, 20 identical pairs within 40 moves, passed: {'BFS': 20, 'UCS': 20, 'IDDFS': 20}
+1,000,000 junctions, 20 identical pairs within 40 moves, passed: {'BFS': 20, 'UCS': 20, 'IDDFS': 20}

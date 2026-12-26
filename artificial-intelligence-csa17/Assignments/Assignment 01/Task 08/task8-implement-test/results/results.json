@@ -1,0 +1,932 @@
+{
+ "seed": 192524316,
+ "budget": 300,
+ "python": "3.13.18",
+ "system": "Linux x86_64",
+ "sizes": [
+  {
+   "size": 1000,
+   "V": 1006,
+   "E": 1499,
+   "D": 32,
+   "cases": [
+    {
+     "case": "T1 start = goal",
+     "start": 0,
+     "goal": 0,
+     "moves": 0,
+     "cost": 0,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 9.110999997119507e-06
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.453999999829648e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.148000000090633e-05
+      }
+     }
+    },
+    {
+     "case": "T2 next door",
+     "start": 0,
+     "goal": 1,
+     "moves": 1,
+     "cost": 14,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 3.5310000001231856e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 0.0001115169999934551
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 3.4747000000834305e-05
+      }
+     }
+    },
+    {
+     "case": "T3 near (10 moves)",
+     "start": 0,
+     "goal": 19,
+     "moves": 10,
+     "cost": 96,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 101,
+       "seconds": 0.0005675609999968856
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 96,
+       "seconds": 0.0002117420000047332
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 101,
+       "seconds": 0.0004788590000117665
+      }
+     }
+    },
+    {
+     "case": "T4 middle",
+     "start": 0,
+     "goal": 79,
+     "moves": 16,
+     "cost": 134,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "16 moves",
+       "moves": 16,
+       "cost": 171,
+       "seconds": 0.00044975900000565616
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "16 moves",
+       "moves": 16,
+       "cost": 134,
+       "seconds": 0.000343100999998569
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "16 moves",
+       "moves": 16,
+       "cost": 171,
+       "seconds": 0.0022617110000027196
+      }
+     }
+    },
+    {
+     "case": "T5 farthest ward",
+     "start": 0,
+     "goal": 999,
+     "moves": 32,
+     "cost": 427,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "32 moves",
+       "moves": 32,
+       "cost": 505,
+       "seconds": 0.000628367999993884
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "32 moves",
+       "moves": 32,
+       "cost": 427,
+       "seconds": 0.0010691749999978128
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "32 moves",
+       "moves": 32,
+       "cost": 505,
+       "seconds": 0.02199220699999671
+      }
+     }
+    },
+    {
+     "case": "T6 sealed ward",
+     "start": 0,
+     "goal": 1000,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.0005544569999926807
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.0010603169999967577
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.027677334000003384
+      }
+     }
+    },
+    {
+     "case": "T7 closed-off start",
+     "start": 1001,
+     "goal": 0,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.846999999268519e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.682700000240402e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.9370000010308104e-05
+      }
+     }
+    }
+   ],
+   "random": {
+    "BFS": [
+     300,
+     300
+    ],
+    "UCS": [
+     300,
+     300
+    ],
+    "IDDFS": [
+     300,
+     300
+    ]
+   },
+   "seconds": 2.8999461020000012
+  },
+  {
+   "size": 10000,
+   "V": 10006,
+   "E": 15516,
+   "D": 122,
+   "cases": [
+    {
+     "case": "T1 start = goal",
+     "start": 0,
+     "goal": 0,
+     "moves": 0,
+     "cost": 0,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 8.319000002643406e-06
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.4249999995618055e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.393700000880017e-05
+      }
+     }
+    },
+    {
+     "case": "T2 next door",
+     "start": 0,
+     "goal": 1,
+     "moves": 1,
+     "cost": 14,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 3.104600000369828e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 8.309199999700922e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 3.260799999793562e-05
+      }
+     }
+    },
+    {
+     "case": "T3 near (10 moves)",
+     "start": 0,
+     "goal": 10,
+     "moves": 10,
+     "cost": 107,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.0006295130000069094
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.0008193839999961483
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.001049329000011312
+      }
+     }
+    },
+    {
+     "case": "T4 middle",
+     "start": 0,
+     "goal": 3599,
+     "moves": 61,
+     "cost": 654,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "61 moves",
+       "moves": 61,
+       "cost": 746,
+       "seconds": 0.0035139700000001994
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "63 moves",
+       "moves": 63,
+       "cost": 654,
+       "seconds": 0.0061707699999971055
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "61 moves",
+       "moves": 61,
+       "cost": 746,
+       "seconds": 0.3904429349999958
+      }
+     }
+    },
+    {
+     "case": "T5 farthest ward",
+     "start": 0,
+     "goal": 9999,
+     "moves": 122,
+     "cost": 1323,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "122 moves",
+       "moves": 122,
+       "cost": 1452,
+       "seconds": 0.0059233779999914304
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "132 moves",
+       "moves": 132,
+       "cost": 1323,
+       "seconds": 0.010767513999994094
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "122 moves",
+       "moves": 122,
+       "cost": 1452,
+       "seconds": 3.894880244999996
+      }
+     }
+    },
+    {
+     "case": "T6 sealed ward",
+     "start": 0,
+     "goal": 10000,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.006225242999988723
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.01153467999999691
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 4.098070233999991
+      }
+     }
+    },
+    {
+     "case": "T7 closed-off start",
+     "start": 10001,
+     "goal": 0,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.8204999995627986e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 5.701200001340112e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.8957999990429926e-05
+      }
+     }
+    }
+   ],
+   "random": {
+    "BFS": [
+     20,
+     20
+    ],
+    "UCS": [
+     20,
+     20
+    ],
+    "IDDFS": [
+     20,
+     20
+    ]
+   },
+   "seconds": 32.10569099099999
+  },
+  {
+   "size": 100000,
+   "V": 100006,
+   "E": 156304,
+   "D": 297,
+   "cases": [
+    {
+     "case": "T1 start = goal",
+     "start": 0,
+     "goal": 0,
+     "moves": 0,
+     "cost": 0,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 1.0754000015822385e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.2650000005342008e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.4138000014772842e-05
+      }
+     }
+    },
+    {
+     "case": "T2 next door",
+     "start": 0,
+     "goal": 1,
+     "moves": 1,
+     "cost": 14,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 4.052399998499823e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 6.0950999994702215e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 5.80979999824649e-05
+      }
+     }
+    },
+    {
+     "case": "T3 near (10 moves)",
+     "start": 0,
+     "goal": 10,
+     "moves": 10,
+     "cost": 107,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.0006189639999831797
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.00047350500000220563
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.0009858509999958187
+      }
+     }
+    },
+    {
+     "case": "T4 middle",
+     "start": 0,
+     "goal": 20674,
+     "moves": 100,
+     "cost": 956,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "100 moves",
+       "moves": 100,
+       "cost": 1030,
+       "seconds": 0.02966715800002362
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "106 moves",
+       "moves": 106,
+       "cost": 956,
+       "seconds": 0.03827485700000466
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "100 moves",
+       "moves": 100,
+       "cost": 1030,
+       "seconds": 8.06889207499998
+      }
+     }
+    },
+    {
+     "case": "T5 farthest ward",
+     "start": 0,
+     "goal": 99999,
+     "moves": 297,
+     "cost": 3328,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "297 moves",
+       "moves": 297,
+       "cost": 3488,
+       "seconds": 0.08350977599999965
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "309 moves",
+       "moves": 309,
+       "cost": 3328,
+       "seconds": 0.13932885299999498
+      },
+      "IDDFS": {
+       "status": "NOT COMPLETED",
+       "output": "-",
+       "seconds": null
+      }
+     }
+    },
+    {
+     "case": "T6 sealed ward",
+     "start": 0,
+     "goal": 100000,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.09292037799997388
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 0.15431840100001182
+      },
+      "IDDFS": {
+       "status": "NOT COMPLETED",
+       "output": "-",
+       "seconds": null
+      }
+     }
+    },
+    {
+     "case": "T7 closed-off start",
+     "start": 100001,
+     "goal": 0,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 5.4843999919285125e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 4.307099993638985e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 6.072700000459008e-05
+      }
+     }
+    }
+   ],
+   "random": {
+    "BFS": [
+     20,
+     20
+    ],
+    "UCS": [
+     20,
+     20
+    ],
+    "IDDFS": [
+     20,
+     20
+    ]
+   },
+   "seconds": 612.704037182
+  },
+  {
+   "size": 1000000,
+   "V": 1000006,
+   "E": 1576800,
+   "D": 1067,
+   "cases": [
+    {
+     "case": "T1 start = goal",
+     "start": 0,
+     "goal": 0,
+     "moves": 0,
+     "cost": 0,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 1.6954999978224805e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.417500002138695e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0",
+       "moves": 0,
+       "cost": 0,
+       "seconds": 2.889500001401757e-05
+      }
+     }
+    },
+    {
+     "case": "T2 next door",
+     "start": 0,
+     "goal": 1,
+     "moves": 1,
+     "cost": 14,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 4.319699996813142e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 6.044600002041989e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "0-1",
+       "moves": 1,
+       "cost": 14,
+       "seconds": 4.0321000028598064e-05
+      }
+     }
+    },
+    {
+     "case": "T3 near (10 moves)",
+     "start": 0,
+     "goal": 10,
+     "moves": 10,
+     "cost": 107,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.000761728999918887
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.00040029599995250464
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "10 moves",
+       "moves": 10,
+       "cost": 107,
+       "seconds": 0.0014078219999191788
+      }
+     }
+    },
+    {
+     "case": "T4 middle",
+     "start": 0,
+     "goal": 7499,
+     "moves": 100,
+     "cost": 879,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "100 moves",
+       "moves": 100,
+       "cost": 1087,
+       "seconds": 0.0887379509999846
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "100 moves",
+       "moves": 100,
+       "cost": 879,
+       "seconds": 0.06622753800002101
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "100 moves",
+       "moves": 100,
+       "cost": 1087,
+       "seconds": 14.491125928999963
+      }
+     }
+    },
+    {
+     "case": "T5 farthest ward",
+     "start": 0,
+     "goal": 999999,
+     "moves": 1067,
+     "cost": 11087,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "1067 moves",
+       "moves": 1067,
+       "cost": 11733,
+       "seconds": 1.2954211659999828
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "1143 moves",
+       "moves": 1143,
+       "cost": 11087,
+       "seconds": 2.2726729769999565
+      },
+      "IDDFS": {
+       "status": "NOT COMPLETED",
+       "output": "-",
+       "seconds": null
+      }
+     }
+    },
+    {
+     "case": "T6 sealed ward",
+     "start": 0,
+     "goal": 1000000,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 1.2975776089999727
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 2.0017508539999653
+      },
+      "IDDFS": {
+       "status": "NOT COMPLETED",
+       "output": "-",
+       "seconds": null
+      }
+     }
+    },
+    {
+     "case": "T7 closed-off start",
+     "start": 1000001,
+     "goal": 0,
+     "moves": null,
+     "cost": null,
+     "results": {
+      "BFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 5.025100017519435e-05
+      },
+      "UCS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 3.821800009973231e-05
+      },
+      "IDDFS": {
+       "status": "PASS",
+       "output": "none",
+       "moves": null,
+       "cost": null,
+       "seconds": 4.79590000850294e-05
+      }
+     }
+    }
+   ],
+   "random": {
+    "BFS": [
+     20,
+     20
+    ],
+    "UCS": [
+     20,
+     20
+    ],
+    "IDDFS": [
+     20,
+     20
+    ]
+   },
+   "seconds": 655.888909877
+  }
+ ]
+}

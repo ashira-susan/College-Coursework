@@ -1,0 +1,97 @@
+seed 192524316 | python 3.13.18 | Linux x86_64 | budget 300 s
+
+=== 1,000 junctions: V=1,006 E=1,499 farthest=32 moves ===
+T1 start = goal        goal=0        expect moves=0 cost=0 | BFS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | UCS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | IDDFS 0 cost=0 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | BFS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | UCS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | IDDFS 0-1 cost=14 -> PASS
+T3 near (10 moves)     goal=19       expect moves=10 cost=96 | BFS   10 moves cost=101 -> PASS
+T3 near (10 moves)     goal=19       expect moves=10 cost=96 | UCS   10 moves cost=96 -> PASS
+T3 near (10 moves)     goal=19       expect moves=10 cost=96 | IDDFS 10 moves cost=101 -> PASS
+T4 middle              goal=79       expect moves=16 cost=134 | BFS   16 moves cost=171 -> PASS
+T4 middle              goal=79       expect moves=16 cost=134 | UCS   16 moves cost=134 -> PASS
+T4 middle              goal=79       expect moves=16 cost=134 | IDDFS 16 moves cost=171 -> PASS
+T5 farthest ward       goal=999      expect moves=32 cost=427 | BFS   32 moves cost=505 -> PASS
+T5 farthest ward       goal=999      expect moves=32 cost=427 | UCS   32 moves cost=427 -> PASS
+T5 farthest ward       goal=999      expect moves=32 cost=427 | IDDFS 32 moves cost=505 -> PASS
+T6 sealed ward         goal=1000     expect moves=None cost=None | BFS   none cost=None -> PASS
+T6 sealed ward         goal=1000     expect moves=None cost=None | UCS   none cost=None -> PASS
+T6 sealed ward         goal=1000     expect moves=None cost=None | IDDFS none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | BFS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | UCS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | IDDFS none cost=None -> PASS
+random pairs [passed, run]: {'BFS': [300, 300], 'UCS': [300, 300], 'IDDFS': [300, 300]} | size finished in 3 s
+
+=== 10,000 junctions: V=10,006 E=15,516 farthest=122 moves ===
+T1 start = goal        goal=0        expect moves=0 cost=0 | BFS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | UCS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | IDDFS 0 cost=0 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | BFS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | UCS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | IDDFS 0-1 cost=14 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | BFS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | UCS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | IDDFS 10 moves cost=107 -> PASS
+T4 middle              goal=3599     expect moves=61 cost=654 | BFS   61 moves cost=746 -> PASS
+T4 middle              goal=3599     expect moves=61 cost=654 | UCS   63 moves cost=654 -> PASS
+T4 middle              goal=3599     expect moves=61 cost=654 | IDDFS 61 moves cost=746 -> PASS
+T5 farthest ward       goal=9999     expect moves=122 cost=1323 | BFS   122 moves cost=1452 -> PASS
+T5 farthest ward       goal=9999     expect moves=122 cost=1323 | UCS   132 moves cost=1323 -> PASS
+T5 farthest ward       goal=9999     expect moves=122 cost=1323 | IDDFS 122 moves cost=1452 -> PASS
+T6 sealed ward         goal=10000    expect moves=None cost=None | BFS   none cost=None -> PASS
+T6 sealed ward         goal=10000    expect moves=None cost=None | UCS   none cost=None -> PASS
+T6 sealed ward         goal=10000    expect moves=None cost=None | IDDFS none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | BFS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | UCS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | IDDFS none cost=None -> PASS
+random pairs [passed, run]: {'BFS': [20, 20], 'UCS': [20, 20], 'IDDFS': [20, 20]} | size finished in 32 s
+
+=== 100,000 junctions: V=100,006 E=156,304 farthest=297 moves ===
+T1 start = goal        goal=0        expect moves=0 cost=0 | BFS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | UCS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | IDDFS 0 cost=0 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | BFS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | UCS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | IDDFS 0-1 cost=14 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | BFS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | UCS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | IDDFS 10 moves cost=107 -> PASS
+T4 middle              goal=20674    expect moves=100 cost=956 | BFS   100 moves cost=1030 -> PASS
+T4 middle              goal=20674    expect moves=100 cost=956 | UCS   106 moves cost=956 -> PASS
+T4 middle              goal=20674    expect moves=100 cost=956 | IDDFS 100 moves cost=1030 -> PASS
+T5 farthest ward       goal=99999    expect moves=297 cost=3328 | BFS   297 moves cost=3488 -> PASS
+T5 farthest ward       goal=99999    expect moves=297 cost=3328 | UCS   309 moves cost=3328 -> PASS
+T5 farthest ward       goal=99999    expect moves=297 cost=3328 | IDDFS - cost=None -> NOT COMPLETED
+T6 sealed ward         goal=100000   expect moves=None cost=None | BFS   none cost=None -> PASS
+T6 sealed ward         goal=100000   expect moves=None cost=None | UCS   none cost=None -> PASS
+T6 sealed ward         goal=100000   expect moves=None cost=None | IDDFS - cost=None -> NOT COMPLETED
+T7 closed-off start    goal=0        expect moves=None cost=None | BFS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | UCS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | IDDFS none cost=None -> PASS
+random pairs [passed, run]: {'BFS': [20, 20], 'UCS': [20, 20], 'IDDFS': [20, 20]} | size finished in 613 s
+
+=== 1,000,000 junctions: V=1,000,006 E=1,576,800 farthest=1067 moves ===
+T1 start = goal        goal=0        expect moves=0 cost=0 | BFS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | UCS   0 cost=0 -> PASS
+T1 start = goal        goal=0        expect moves=0 cost=0 | IDDFS 0 cost=0 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | BFS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | UCS   0-1 cost=14 -> PASS
+T2 next door           goal=1        expect moves=1 cost=14 | IDDFS 0-1 cost=14 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | BFS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | UCS   10 moves cost=107 -> PASS
+T3 near (10 moves)     goal=10       expect moves=10 cost=107 | IDDFS 10 moves cost=107 -> PASS
+T4 middle              goal=7499     expect moves=100 cost=879 | BFS   100 moves cost=1087 -> PASS
+T4 middle              goal=7499     expect moves=100 cost=879 | UCS   100 moves cost=879 -> PASS
+T4 middle              goal=7499     expect moves=100 cost=879 | IDDFS 100 moves cost=1087 -> PASS
+T5 farthest ward       goal=999999   expect moves=1067 cost=11087 | BFS   1067 moves cost=11733 -> PASS
+T5 farthest ward       goal=999999   expect moves=1067 cost=11087 | UCS   1143 moves cost=11087 -> PASS
+T5 farthest ward       goal=999999   expect moves=1067 cost=11087 | IDDFS - cost=None -> NOT COMPLETED
+T6 sealed ward         goal=1000000  expect moves=None cost=None | BFS   none cost=None -> PASS
+T6 sealed ward         goal=1000000  expect moves=None cost=None | UCS   none cost=None -> PASS
+T6 sealed ward         goal=1000000  expect moves=None cost=None | IDDFS - cost=None -> NOT COMPLETED
+T7 closed-off start    goal=0        expect moves=None cost=None | BFS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | UCS   none cost=None -> PASS
+T7 closed-off start    goal=0        expect moves=None cost=None | IDDFS none cost=None -> PASS
+random pairs [passed, run]: {'BFS': [20, 20], 'UCS': [20, 20], 'IDDFS': [20, 20]} | size finished in 656 s

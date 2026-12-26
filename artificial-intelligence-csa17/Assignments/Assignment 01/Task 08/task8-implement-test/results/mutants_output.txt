@@ -1,0 +1,4 @@
+BFS   | Stack instead of queue       | wrong on 291/300 | first: 192 to 253: not the fewest moves
+UCS   | Goal tested on generation    | wrong on 25/300 | first: 192 to 253: not the cheapest route
+IDDFS | Visited set, no depth table  | wrong on 175/300 | first: 192 to 253: not the fewest moves
+IDDFS | Fixed limit of 20            | wrong on 170/300 | first: 113 to 848: missed a reachable goal

@@ -1,0 +1,14 @@
+test_bad_input_is_rejected (test_search.Robustness.test_bad_input_is_rejected) ... ok
+test_long_corridor (test_search.Robustness.test_long_corridor) ... ok
+test_recursion_limit_failure_mode (test_search.Robustness.test_recursion_limit_failure_mode)
+Documents a known limit: IDDFS needs a call stack as deep as the route. ... ok
+test_same_answer_every_run (test_search.Robustness.test_same_answer_every_run) ... ok
+test_every_pair_against_brute_force (test_search.SmallGraph.test_every_pair_against_brute_force) ... ok
+test_reachable_goal (test_search.SmallGraph.test_reachable_goal) ... ok
+test_start_equals_goal (test_search.SmallGraph.test_start_equals_goal) ... ok
+test_unreachable_goal (test_search.SmallGraph.test_unreachable_goal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.675s
+
+OK

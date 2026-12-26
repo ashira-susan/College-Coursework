@@ -1,0 +1,30 @@
+[
+ {
+  "algorithm": "BFS",
+  "fault": "Stack instead of queue",
+  "wrong": 291,
+  "pairs": 300,
+  "example": "192 to 253: not the fewest moves"
+ },
+ {
+  "algorithm": "UCS",
+  "fault": "Goal tested on generation",
+  "wrong": 25,
+  "pairs": 300,
+  "example": "192 to 253: not the cheapest route"
+ },
+ {
+  "algorithm": "IDDFS",
+  "fault": "Visited set, no depth table",
+  "wrong": 175,
+  "pairs": 300,
+  "example": "192 to 253: not the fewest moves"
+ },
+ {
+  "algorithm": "IDDFS",
+  "fault": "Fixed limit of 20",
+  "wrong": 170,
+  "pairs": 300,
+  "example": "113 to 848: missed a reachable goal"
+ }
+]
