@@ -1,0 +1,38 @@
+== 1. complete b-ary trees, goal absent (every branch searched) ==
+{'b': 2, 'n': 3, 'C': 15, 'calls': 15, 'E': 14, 'exam': 14, 'Eu': 20, 'examu': 20, 'callsu': 15}
+{'b': 2, 'n': 6, 'C': 127, 'calls': 127, 'E': 126, 'exam': 126, 'Eu': 188, 'examu': 188, 'callsu': 127}
+{'b': 2, 'n': 10, 'C': 2047, 'calls': 2047, 'E': 2046, 'exam': 2046, 'Eu': 3068, 'examu': 3068, 'callsu': 2047}
+{'b': 3, 'n': 3, 'C': 40, 'calls': 40, 'E': 39, 'exam': 39, 'Eu': 51, 'examu': 51, 'callsu': 40}
+{'b': 3, 'n': 5, 'C': 364, 'calls': 364, 'E': 363, 'exam': 363, 'Eu': 483, 'examu': 483, 'callsu': 364}
+{'b': 3, 'n': 8, 'C': 9841, 'calls': 9841, 'E': 9840, 'exam': 9840, 'Eu': 13119, 'examu': 13119, 'callsu': 9841}
+{'b': 4, 'n': 4, 'C': 341, 'calls': 341, 'E': 340, 'exam': 340, 'Eu': 424, 'examu': 424, 'callsu': 341}
+{'b': 4, 'n': 6, 'C': 5461, 'calls': 5461, 'E': 5460, 'exam': 5460, 'Eu': 6824, 'examu': 6824, 'callsu': 5461}
+
+== 2. worked example, nine-node graph, goal W, limit 3 ==
+P n=3 internal exam=2 rejected=[]
+  J1 n=2 internal exam=3 rejected=['P']
+    J2 n=1 internal exam=4 rejected=['P', 'J1']
+      J3 n=0 cutoff exam=0 rejected=[]
+      J4 n=0 cutoff exam=0 rejected=[]
+    J3 n=1 internal exam=3 rejected=['J1', 'J2']
+      L1 n=0 cutoff exam=0 rejected=[]
+  J2 n=2 internal exam=4 rejected=['P', 'J1', 'J3']
+    J4 n=1 internal exam=2 rejected=['J2']
+      W n=0 goal exam=0 rejected=[]
+
+== 3. synthetic hospital graph, 1,000 states, goal absent ==
+{'n': 1, 'calls': 4, 'exam': 3, 'Cb': 5, 'Eb': 4}
+{'n': 2, 'calls': 10, 'exam': 12, 'Cb': 17, 'Eb': 20}
+{'n': 3, 'calls': 20, 'exam': 29, 'Cb': 53, 'Eb': 68}
+{'n': 4, 'calls': 36, 'exam': 57, 'Cb': 161, 'Eb': 212}
+{'n': 5, 'calls': 58, 'exam': 103, 'Cb': 485, 'Eb': 644}
+{'n': 6, 'calls': 91, 'exam': 169, 'Cb': 1457, 'Eb': 1940}
+{'n': 7, 'calls': 137, 'exam': 266, 'Cb': 4373, 'Eb': 5828}
+{'n': 8, 'calls': 198, 'exam': 407, 'Cb': 13121, 'Eb': 17492}
+{'n': 9, 'calls': 275, 'exam': 596, 'Cb': 39365, 'Eb': 52484}
+{'n': 10, 'calls': 368, 'exam': 834, 'Cb': 118097, 'Eb': 157460}
+{'n': 11, 'calls': 482, 'exam': 1126, 'Cb': 354293, 'Eb': 472388}
+{'n': 12, 'calls': 617, 'exam': 1479, 'Cb': 1062881, 'Eb': 1417172}
+
+recursive calls made by internal calls at limit 32: {'0': 1435, '1': 3174, '2': 1446, '3': 180} mean 1.060 Delta 4
+python 3.13.18 seed 192524316 - all assertions passed
