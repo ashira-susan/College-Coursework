@@ -1,0 +1,3 @@
+BFS   goal tests= 9  expansions= 5  successors=14  insertions= 8  comparisons=0
+UCS   goal tests=12  expansions=11  successors=25  insertions=13  comparisons=30
+IDDFS goal tests=19  expansions= 8  successors=15  insertions=15  comparisons=0
