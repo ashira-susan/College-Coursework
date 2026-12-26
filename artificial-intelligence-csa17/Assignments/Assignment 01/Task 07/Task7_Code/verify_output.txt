@@ -1,0 +1,18 @@
+b=1: limits 0..14 all match (C(l), S(l), sum and stack depth)
+b=2: limits 0..18 all match (C(l), S(l), sum and stack depth)
+b=3: limits 0..12 all match (C(l), S(l), sum and stack depth)
+b=4: limits 0..10 all match (C(l), S(l), sum and stack depth)
+b=5: limits 0..8 all match (C(l), S(l), sum and stack depth)
+hospital 0 {'calls': 1, 'succ': 0, 'depth': 1}
+hospital 1 {'calls': 3, 'succ': 2, 'depth': 2}
+hospital 2 {'calls': 8, 'succ': 7, 'depth': 3}
+hospital 3 {'calls': 23, 'succ': 22, 'depth': 4}
+hospital 4 {'calls': 76, 'succ': 75, 'depth': 5}
+hospital 5 {'calls': 244, 'succ': 243, 'depth': 6}
+hospital 6 {'calls': 846, 'succ': 845, 'depth': 7}
+hospital 7 {'calls': 2942, 'succ': 2941, 'depth': 8}
+hospital 8 {'calls': 10221, 'succ': 10220, 'depth': 9}
+hospital 9 {'calls': 35687, 'succ': 35686, 'depth': 10}
+hospital 10 {'calls': 124528, 'succ': 124527, 'depth': 11}
+hospital 11 {'calls': 435630, 'succ': 435629, 'depth': 12}
+hospital 12 {'calls': 999999, 'succ': 999998, 'depth': 13}
