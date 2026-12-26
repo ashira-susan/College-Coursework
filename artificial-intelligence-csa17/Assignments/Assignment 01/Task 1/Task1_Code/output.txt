@@ -1,0 +1,6 @@
+BFS   route=P > J > A2 > W2  moves=3  time=18
+      unreachable ward -> None;  start = goal -> ['P']
+UCS   route=P > J > LA > A2 > W2  moves=4  time=15
+      unreachable ward -> None;  start = goal -> ['P']
+IDDFS route=P > J > A2 > W2  moves=3  time=18
+      unreachable ward -> None;  start = goal -> ['P']
