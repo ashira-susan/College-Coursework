@@ -1,0 +1,83 @@
+Python 3.13.18 | graph seed 42 | goal seeds 43, 44, 45
+
+=== n = 1,000  corridors = 1,040  max depth = 7  build 0.001 s ===
+start = goal BFS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.008 ms (sd 0.001)
+start = goal UCS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.012 ms (sd 0.002)
+start = goal IDDFS gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.008 ms (sd 0.002)
+near ward    BFS   gen          1 exp          1 frontier       1 depth  1 cost  1 optimal yes      0.018 ms (sd 0.004)
+near ward    UCS   gen          2 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.017 ms (sd 0.004)
+near ward    IDDFS gen          1 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.014 ms (sd 0.003)
+middle ward  BFS   gen         16 exp          5 frontier       6 depth  3 cost 14 optimal yes      0.021 ms (sd 0.004)
+middle ward  UCS   gen        132 exp         36 frontier      63 depth  3 cost 14 optimal yes      0.058 ms (sd 0.007)
+middle ward  IDDFS gen         17 exp          8 frontier       4 depth  3 cost 14 optimal yes      0.021 ms (sd 0.003)
+deep ward    BFS   gen        379 exp         89 frontier     193 depth  6 cost 28 optimal NO       0.074 ms (sd 0.030)
+deep ward    UCS   gen        966 exp        331 frontier     282 depth  7 cost 26 optimal yes      0.265 ms (sd 0.015)
+deep ward    IDDFS gen        427 exp        135 frontier       7 depth  6 cost 28 optimal NO       0.136 ms (sd 0.019)
+unreachable  BFS   gen      2,080 exp        999 frontier     708 no route (correct)                0.260 ms (sd 0.027)
+unreachable  UCS   gen      2,080 exp        999 frontier     331 no route (correct)                0.583 ms (sd 0.009)
+unreachable  IDDFS gen     51,825 exp     48,628 frontier      26 no route (correct)               16.937 ms (sd 0.113)
+20 wards     BFS   gen        543.6 exp        123.5 frontier       289.5 depth 5.55 cost 28.35 optimal 20/20  0.054 ms
+20 wards     UCS   gen      1,194.5 exp        486.9 frontier       258.1 depth 5.55 cost 28.35 optimal 20/20  0.274 ms
+20 wards     IDDFS gen        617.9 exp        187.5 frontier         6.5 depth 5.55 cost 28.35 optimal 20/20  0.156 ms
+
+=== n = 10,000  corridors = 10,509  max depth = 8  build 0.007 s ===
+start = goal BFS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.008 ms (sd 0.001)
+start = goal UCS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.012 ms (sd 0.002)
+start = goal IDDFS gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.009 ms (sd 0.001)
+near ward    BFS   gen          1 exp          1 frontier       1 depth  1 cost  1 optimal yes      0.019 ms (sd 0.003)
+near ward    UCS   gen          2 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.026 ms (sd 0.022)
+near ward    IDDFS gen          1 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.013 ms (sd 0.001)
+middle ward  BFS   gen         52 exp         13 frontier      25 depth  4 cost 18 optimal yes      0.029 ms (sd 0.006)
+middle ward  UCS   gen        395 exp         94 frontier     204 depth  4 cost 18 optimal yes      0.172 ms (sd 0.032)
+middle ward  IDDFS gen         57 exp         21 frontier       5 depth  4 cost 18 optimal yes      0.033 ms (sd 0.003)
+deep ward    BFS   gen      1,323 exp        293 frontier     711 depth  7 cost 24 optimal yes      0.191 ms (sd 0.020)
+deep ward    UCS   gen      1,535 exp        406 frontier     692 depth  7 cost 24 optimal yes      0.506 ms (sd 0.048)
+deep ward    IDDFS gen      1,466 exp        433 frontier       8 depth  7 cost 24 optimal yes      0.472 ms (sd 0.056)
+unreachable  BFS   gen     21,018 exp      9,999 frontier   7,119 no route (correct)                2.759 ms (sd 0.129)
+unreachable  UCS   gen     21,018 exp      9,999 frontier   2,769 no route (correct)                8.703 ms (sd 0.273)
+unreachable  IDDFS gen  3,946,404 exp  3,821,001 frontier      55 no route (correct)             1312.291 ms (sd 11.540)
+20 wards     BFS   gen      6,741.8 exp      1,479.5 frontier     3,651.6 depth 7.55 cost 40.05 optimal 20/20  0.724 ms
+20 wards     UCS   gen     12,133.0 exp      4,899.8 frontier     2,321.9 depth 7.55 cost 40.05 optimal 20/20  4.689 ms
+20 wards     IDDFS gen      7,716.1 exp      2,184.2 frontier         8.6 depth 7.55 cost 40.05 optimal 20/20  1.999 ms
+
+=== n = 100,000  corridors = 105,010  max depth = 10  build 0.084 s ===
+start = goal BFS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.023 ms (sd 0.017)
+start = goal UCS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.034 ms (sd 0.018)
+start = goal IDDFS gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.020 ms (sd 0.001)
+near ward    BFS   gen          1 exp          1 frontier       1 depth  1 cost  1 optimal yes      0.037 ms (sd 0.004)
+near ward    UCS   gen          2 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.036 ms (sd 0.004)
+near ward    IDDFS gen          1 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.040 ms (sd 0.018)
+middle ward  BFS   gen        194 exp         46 frontier      99 depth  5 cost 15 optimal yes      0.084 ms (sd 0.007)
+middle ward  UCS   gen        214 exp         51 frontier     108 depth  5 cost 15 optimal yes      0.152 ms (sd 0.005)
+middle ward  IDDFS gen        225 exp         72 frontier       6 depth  5 cost 15 optimal yes      0.124 ms (sd 0.019)
+deep ward    BFS   gen     15,068 exp      3,299 frontier   8,183 depth  9 cost 33 optimal yes      2.305 ms (sd 0.074)
+deep ward    UCS   gen     14,882 exp      3,997 frontier   6,527 depth  9 cost 33 optimal yes      8.549 ms (sd 0.493)
+deep ward    IDDFS gen     18,249 exp      5,137 frontier      10 depth  9 cost 33 optimal yes      5.599 ms (sd 0.105)
+unreachable  BFS   gen    210,020 exp     99,999 frontier  71,330 no route (correct)               30.153 ms (sd 0.615)
+unreachable  UCS   gen    210,020 exp     99,999 frontier  24,355 no route (correct)              234.340 ms (sd 7.269)
+unreachable  IDDFS gen 20,000,001 exp 17,718,174 frontier      33 STOPPED at cap                 6624.815 ms (sd 71.205)
+20 wards     BFS   gen     58,256.1 exp     12,710.2 frontier    31,615.2 depth 9.40 cost 47.50 optimal 16/20  7.648 ms
+20 wards     UCS   gen     96,344.1 exp     38,550.4 frontier    19,224.7 depth 9.60 cost 47.25 optimal 20/20  89.443 ms
+20 wards     IDDFS gen     73,982.0 exp     20,705.8 frontier        10.4 depth 9.40 cost 47.50 optimal 16/20  21.581 ms
+
+=== n = 1,000,000  corridors = 1,050,285  max depth = 12  build 0.806 s ===
+start = goal BFS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.015 ms (sd 0.004)
+start = goal UCS   gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.028 ms (sd 0.004)
+start = goal IDDFS gen          0 exp          0 frontier       1 depth  0 cost  0 optimal yes      0.020 ms (sd 0.002)
+near ward    BFS   gen          1 exp          1 frontier       1 depth  1 cost  1 optimal yes      0.034 ms (sd 0.006)
+near ward    UCS   gen          2 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.030 ms (sd 0.004)
+near ward    IDDFS gen          1 exp          1 frontier       2 depth  1 cost  1 optimal yes      0.029 ms (sd 0.004)
+middle ward  BFS   gen        702 exp        157 frontier     363 depth  6 cost 33 optimal yes      0.162 ms (sd 0.053)
+middle ward  UCS   gen     22,174 exp      5,218 frontier  11,440 depth  6 cost 33 optimal yes     16.925 ms (sd 4.567)
+middle ward  IDDFS gen        840 exp        250 frontier       7 depth  6 cost 33 optimal yes      0.388 ms (sd 0.088)
+deep ward    BFS   gen    190,360 exp     41,485 frontier 103,253 depth 11 cost 62 optimal NO      37.110 ms (sd 5.707)
+deep ward    UCS   gen  1,125,644 exp    427,793 frontier 242,574 depth 12 cost 58 optimal yes   2082.131 ms (sd 40.688)
+deep ward    IDDFS gen    257,029 exp     71,492 frontier      12 depth 11 cost 62 optimal NO      88.394 ms (sd 11.900)
+unreachable  BFS   gen  2,100,570 exp    999,999 frontier 714,174 no route (correct)              361.556 ms (sd 57.179)
+unreachable  UCS   gen  2,100,570 exp    999,999 frontier 242,866 no route (correct)             4883.764 ms (sd 215.561)
+unreachable  IDDFS gen 20,000,001 exp 13,642,255 frontier      17 STOPPED at cap                 7792.511 ms (sd 500.541)
+20 wards     BFS   gen    510,252.0 exp    111,013.2 frontier   277,147.9 depth 11.00 cost 62.70 optimal 17/20  88.191 ms
+20 wards     UCS   gen  1,351,725.4 exp    563,956.8 frontier   229,116.0 depth 11.15 cost 62.10 optimal 20/20  3037.119 ms
+20 wards     IDDFS gen    721,741.1 exp    200,615.6 frontier        12.0 depth 11.00 cost 62.70 optimal 17/20  194.303 ms
+
+All routes validated. Saved results9.json and results9.csv
