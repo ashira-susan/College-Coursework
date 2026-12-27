@@ -1,0 +1,23 @@
+B V=64 random k=1 original=1.00 | none: plan 5.0 stored 30.0 | sensor: plan 5.0 stored 64.0 | pair: plan 5.0 stored 0.0
+B V=64 random k=2 original=0.63 | none: plan 8.0 stored 427.5 | sensor: plan 8.0 stored 64.0 | pair: plan 10.0 stored 135.5
+B V=64 random k=4 original=0.38 | none: plan 10.0 stored 10208.5 | sensor: plan 8.0 stored 64.0 | pair: plan 16.0 stored 397.0
+B V=64 random k=8 original=0.30 | none: plan 11.0 stored 115536.0 | sensor: plan 9.0 stored 67.0 | pair: plan 19.5 stored 402.5
+B V=64 same   k=2 original=0.62 | none: plan 8.0 stored 198.0 | sensor: plan 7.0 stored 67.0 | pair: plan 10.0 stored 182.0
+B V=64 same   k=4 original=0.47 | none: plan 8.0 stored 2096.5 | sensor: plan 8.0 stored 74.0 | pair: plan 13.0 stored 249.5
+B V=64 same   k=8 original=0.38 | none: plan 9.0 stored 27729.0 | sensor: plan 8.0 stored 89.0 | pair: plan 14.0 stored 204.0
+C V=   32 k=2 finished 5/5 stored=[72, 142, 46, 151, 23] plan=[5, 6, 5, 7, 3]
+C V=   32 k=4 finished 5/5 stored=[334, 173, 188, 652, 233] plan=[5, 5, 5, 6, 5]
+C V=   32 k=8 finished 5/5 stored=[2793, 3649, 2083, 3164, 1402] plan=[7, 7, 7, 7, 7]
+C V=   64 k=2 finished 5/5 stored=[394, 482, 41, 738, 46] plan=[8, 11, 5, 11, 4]
+C V=   64 k=4 finished 5/5 stored=[8037, 460, 2791, 1415, 109] plan=[9, 6, 9, 8, 5]
+C V=   64 k=8 finished 5/5 stored=[76092, 199870, 111130, 25740, 84799] plan=[11, 11, 11, 10, 11]
+C V=  100 k=2 finished 5/5 stored=[393, 707, 371, 197, 1140] plan=[9, 12, 8, 7, 13]
+C V=  100 k=4 finished 5/5 stored=[9280, 10273, 17915, 17977, 21719] plan=[10, 12, 12, 12, 12]
+C V=  100 k=8 finished 2/5 stored=[1000000, 1000000, 526934, 1000000, 826747] plan=[None, None, 14, None, 12]
+C V=  216 k=2 finished 5/5 stored=[560, 3205, 2165, 7508, 2851] plan=[11, 16, 11, 17, 15]
+C V=  216 k=4 finished 5/5 stored=[129472, 70372, 467780, 290723, 433302] plan=[15, 15, 17, 15, 16]
+C V=  216 k=8 finished 0/5 stored=[1000000, 1000000, 1000000, 1000000, 1000000] plan=[None, None, None, None, None]
+C V= 1000 k=2 finished 5/5 stored=[2212, 62892, 1890, 13694, 9907] plan=[14, 30, 15, 17, 19]
+C V= 1000 k=4 finished 1/5 stored=[1000000, 626055, 1000000, 1000000, 1000000] plan=[None, 16, None, None, None]
+C V= 1000 k=8 finished 0/5 stored=[1000000, 1000000, 1000000, 1000000, 1000000] plan=[None, None, None, None, None]
+E ring of 6 identical junctions: {'sensorless_plan': None, 'beliefs_searched': 6, 'sensor_solvable': False}

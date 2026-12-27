@@ -1,0 +1,9 @@
+test_backward_labelling_matches_recursive_search (test_belief.Checks.test_backward_labelling_matches_recursive_search) ... ok
+test_k1_is_the_original_problem (test_belief.Checks.test_k1_is_the_original_problem) ... ok
+test_no_plan_is_reported (test_belief.Checks.test_no_plan_is_reported) ... ok
+test_shortest_by_exhaustive_words (test_belief.Checks.test_shortest_by_exhaustive_words) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.255s
+
+OK
