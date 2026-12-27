@@ -1,0 +1,64 @@
+E1    1,000 farthest BFS   gen=      2,982 exp=       997 frontier=    55 stored=    1,000 bytes=     56,840 time=0.0003s sd=0.0000
+E1    1,000 farthest UCS   gen=      2,987 exp=       999 frontier=    58 stored=    1,000 bytes=    100,872 time=0.0007s sd=0.0000
+E1    1,000 farthest IDDFS gen=    177,586 exp=    57,863 frontier=    33 stored=      253 bytes=     94,020 time=0.0244s sd=0.0007
+E1    1,000 sealed   BFS   gen=      2,990 exp=     1,000 frontier=    55 stored=    1,000 bytes=     56,840 time=0.0003s sd=0.0000
+E1    1,000 sealed   UCS   gen=      2,990 exp=     1,000 frontier=    58 stored=    1,000 bytes=    100,872 time=0.0007s sd=0.0000
+E1    1,000 sealed   IDDFS gen=    214,130 exp=    69,766 frontier=    34 stored=    1,000 bytes=     94,116 time=0.0289s sd=0.0006
+E1   10,000 farthest BFS   gen=     31,016 exp=     9,997 frontier=   105 stored=   10,000 bytes=    444,440 time=0.0075s sd=0.0022
+E1   10,000 farthest UCS   gen=     30,993 exp=     9,989 frontier=   137 stored=    9,995 bytes=    887,064 time=0.0110s sd=0.0006
+E1   10,000 farthest IDDFS gen= 31,767,554 exp=10,075,042 frontier=   123 stored=    2,953 bytes=    743,404 time=4.3770s sd=0.1416
+E1   10,000 sealed   BFS   gen=     31,024 exp=    10,000 frontier=   105 stored=   10,000 bytes=    444,440 time=0.0047s sd=0.0008
+E1   10,000 sealed   UCS   gen=     31,024 exp=    10,000 frontier=   137 stored=   10,000 bytes=    887,064 time=0.0102s sd=0.0005
+E1   10,000 sealed   IDDFS gen= 33,419,661 exp=10,601,159 frontier=   124 stored=   10,000 bytes=    743,548 time=4.2316s sd=0.0974
+E3   10,000 d=40 BFS   gen=    8,890 time=0.0013s
+E3   10,000 d=40 UCS   gen=    7,050 time=0.0019s
+E3   10,000 d=40 IDDFS gen=  632,637 time=0.0820s
+E1  100,000 farthest BFS   gen=    312,593 exp=    99,997 frontier=   410 stored=  100,000 bytes=  7,869,032 time=0.0485s sd=0.0011
+E1  100,000 farthest UCS   gen=    312,585 exp=    99,994 frontier=   475 stored=   99,998 bytes= 15,894,088 time=0.1298s sd=0.0042
+E1  100,000 sealed   BFS   gen=    312,600 exp=   100,000 frontier=   410 stored=  100,000 bytes=  7,869,032 time=0.0452s sd=0.0016
+E1  100,000 sealed   UCS   gen=    312,600 exp=   100,000 frontier=   475 stored=  100,000 bytes= 15,894,088 time=0.1271s sd=0.0018
+E3  100,000 d=40 BFS   gen=   19,717 time=0.0033s
+E3  100,000 d=40 UCS   gen=    6,262 time=0.0021s
+E3  100,000 d=40 IDDFS gen=1,061,627 time=0.1500s
+E1 1,000,000 farthest BFS   gen=  3,153,583 exp=   999,997 frontier= 1,020 stored=1,000,000 bytes= 62,924,024 time=0.5948s sd=0.0169
+E1 1,000,000 farthest UCS   gen=  3,153,515 exp=   999,974 frontier= 1,208 stored=  999,983 bytes=127,273,352 time=1.6335s sd=0.0227
+E1 1,000,000 sealed   BFS   gen=  3,153,592 exp= 1,000,000 frontier= 1,020 stored=1,000,000 bytes= 62,924,024 time=0.6548s sd=0.1019
+E1 1,000,000 sealed   UCS   gen=  3,153,592 exp= 1,000,000 frontier= 1,208 stored=1,000,000 bytes=127,273,352 time=1.7391s sd=0.0882
+E3 1,000,000 d=40 BFS   gen=   29,602 time=0.0093s
+E3 1,000,000 d=40 UCS   gen=   12,002 time=0.0056s
+E3 1,000,000 d=40 IDDFS gen=1,353,497 time=0.2185s
+E2 d=10  BFS   gen=       509 frontier=   55 stored=    221 time=0.0002s
+E2 d=10  UCS   gen=       363 frontier=   32 stored=    141 time=0.0002s
+E2 d=10  IDDFS gen=     1,941 frontier=   11 stored=     11 time=0.0006s
+E2 d=20  BFS   gen=     4,178 frontier=  210 stored=  1,541 time=0.0015s
+E2 d=20  UCS   gen=     1,702 frontier=   78 stored=    608 time=0.0009s
+E2 d=20  IDDFS gen=    47,583 frontier=   21 stored=     21 time=0.0083s
+E2 d=30  BFS   gen=    13,640 frontier=  410 stored=  4,741 time=0.0045s
+E2 d=30  UCS   gen=     4,769 frontier=  158 stored=  1,643 time=0.0022s
+E2 d=30  IDDFS gen=   338,293 frontier=   31 stored=     31 time=0.0548s
+E2 d=40  BFS   gen=    29,602 frontier=  610 stored=  9,941 time=0.0082s
+E2 d=40  UCS   gen=    12,002 frontier=  293 stored=  3,999 time=0.0056s
+E2 d=40  IDDFS gen= 1,353,497 frontier=   41 stored=     41 time=0.2321s
+E2 d=60  BFS   gen=    80,263 frontier=  966 stored= 26,187 time=0.0276s
+E2 d=60  UCS   gen=    24,744 frontier=  446 stored=  8,120 time=0.0130s
+E2 d=60  IDDFS gen= 9,088,695 frontier=   61 stored=    712 time=1.4404s
+E2 d=80  BFS   gen=   143,833 frontier=1,020 stored= 46,431 time=0.0442s
+E2 d=80  UCS   gen=    42,116 frontier=  604 stored= 13,708 time=0.0219s
+E2 d=80  IDDFS gen=33,115,403 frontier=   81 stored=  7,183 time=6.0619s
+E2 d=100 BFS   gen=   207,983 frontier=1,020 stored= 66,830 time=0.0679s
+E2 d=100 UCS   gen=    95,780 frontier=  908 stored= 31,025 time=0.0758s
+E2 d=100 IDDFS gen=85,411,053 frontier=  101 stored= 20,472 time=17.0936s
+E5 BFS gc=on 1.150s
+E5 BFS gc=off 1.062s
+E5 UCS gc=on 2.352s
+E5 UCS gc=off 2.475s
+E4 ties BFS   min=15,146 max=15,149
+E4 ties UCS   min=14,918 max=14,918
+E4 ties IDDFS min=3,004,128 max=3,167,571
+E4 tree {'d': 4, 'V': 121, 'bfs': 120, 'bfs_theory': 120, 'frontier': 80, 'frontier_theory': 80, 'iddfs': 179, 'iddfs_theory': 179}
+E4 tree {'d': 5, 'V': 364, 'bfs': 363, 'bfs_theory': 363, 'frontier': 242, 'frontier_theory': 242, 'iddfs': 543, 'iddfs_theory': 543}
+E4 tree {'d': 6, 'V': 1093, 'bfs': 1092, 'bfs_theory': 1092, 'frontier': 728, 'frontier_theory': 728, 'iddfs': 1636, 'iddfs_theory': 1636}
+E4 tree {'d': 7, 'V': 3280, 'bfs': 3279, 'bfs_theory': 3279, 'frontier': 2186, 'frontier_theory': 2186, 'iddfs': 4916, 'iddfs_theory': 4916}
+E4 tree {'d': 8, 'V': 9841, 'bfs': 9840, 'bfs_theory': 9840, 'frontier': 6560, 'frontier_theory': 6560, 'iddfs': 14757, 'iddfs_theory': 14757}
+E4 tree {'d': 9, 'V': 29524, 'bfs': 29523, 'bfs_theory': 29523, 'frontier': 19682, 'frontier_theory': 19682, 'iddfs': 44281, 'iddfs_theory': 44281}
+E4 tree {'d': 10, 'V': 88573, 'bfs': 88572, 'bfs_theory': 88572, 'frontier': 59048, 'frontier_theory': 59048, 'iddfs': 132854, 'iddfs_theory': 132854}

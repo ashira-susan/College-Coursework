@@ -1,0 +1,818 @@
+{
+ "seed": 192524316,
+ "python": "3.13.18",
+ "runs": 5,
+ "scale": [
+  {
+   "size": 1000,
+   "V": 1006,
+   "E": 1499,
+   "D": 32,
+   "delta": 4,
+   "reachable": 1000,
+   "cases": {
+    "farthest": {
+     "BFS": {
+      "generated": 2982,
+      "expanded": 997,
+      "frontier": 55,
+      "stored": 1000,
+      "time": 0.000338151399999731,
+      "sd": 3.282094591264692e-05,
+      "moves": 32,
+      "bytes": 56840
+     },
+     "UCS": {
+      "generated": 2987,
+      "expanded": 999,
+      "frontier": 58,
+      "stored": 1000,
+      "pushes": 1098,
+      "stale": 96,
+      "time": 0.0007366129999986981,
+      "sd": 2.427472593498164e-05,
+      "moves": 32,
+      "bytes": 100872
+     },
+     "IDDFS": {
+      "generated": 177586,
+      "expanded": 57863,
+      "frontier": 33,
+      "stored": 253,
+      "calls": 64197,
+      "D": 32,
+      "time": 0.02435125620000065,
+      "sd": 0.0006642216698356352,
+      "moves": 32,
+      "bytes": 94020
+     }
+    },
+    "sealed": {
+     "BFS": {
+      "generated": 2990,
+      "expanded": 1000,
+      "frontier": 55,
+      "stored": 1000,
+      "time": 0.00033533080000012203,
+      "sd": 3.700371934454563e-05,
+      "moves": null,
+      "bytes": 56840
+     },
+     "UCS": {
+      "generated": 2990,
+      "expanded": 1000,
+      "frontier": 58,
+      "stored": 1000,
+      "pushes": 1098,
+      "stale": 98,
+      "time": 0.000736493200000865,
+      "sd": 3.887132459446774e-05,
+      "moves": null,
+      "bytes": 100872
+     },
+     "IDDFS": {
+      "generated": 214130,
+      "expanded": 69766,
+      "frontier": 34,
+      "stored": 1000,
+      "calls": 76750,
+      "D": 33,
+      "time": 0.02889013140000003,
+      "sd": 0.0005983420177508288,
+      "moves": null,
+      "bytes": 94116
+     }
+    }
+   },
+   "lower": 51021
+  },
+  {
+   "size": 10000,
+   "V": 10006,
+   "E": 15516,
+   "D": 122,
+   "delta": 4,
+   "reachable": 10000,
+   "cases": {
+    "farthest": {
+     "BFS": {
+      "generated": 31016,
+      "expanded": 9997,
+      "frontier": 105,
+      "stored": 10000,
+      "time": 0.007533842600000185,
+      "sd": 0.0022212235358875865,
+      "moves": 122,
+      "bytes": 444440
+     },
+     "UCS": {
+      "generated": 30993,
+      "expanded": 9989,
+      "frontier": 137,
+      "stored": 9995,
+      "pushes": 11041,
+      "stale": 1046,
+      "time": 0.011040184599999493,
+      "sd": 0.0006201055083585145,
+      "moves": 132,
+      "bytes": 887064
+     },
+     "IDDFS": {
+      "generated": 31767554,
+      "expanded": 10075042,
+      "frontier": 123,
+      "stored": 2953,
+      "calls": 10349393,
+      "D": 122,
+      "time": 4.376981292799998,
+      "sd": 0.14161050519968713,
+      "moves": 122,
+      "bytes": 743404
+     }
+    },
+    "sealed": {
+     "BFS": {
+      "generated": 31024,
+      "expanded": 10000,
+      "frontier": 105,
+      "stored": 10000,
+      "time": 0.004708123399996112,
+      "sd": 0.0007813714754442928,
+      "moves": null,
+      "bytes": 444440
+     },
+     "UCS": {
+      "generated": 31024,
+      "expanded": 10000,
+      "frontier": 137,
+      "stored": 10000,
+      "pushes": 11047,
+      "stale": 1047,
+      "time": 0.010186046399996939,
+      "sd": 0.0005070146714145054,
+      "moves": null,
+      "bytes": 887064
+     },
+     "IDDFS": {
+      "generated": 33419661,
+      "expanded": 10601159,
+      "frontier": 124,
+      "stored": 10000,
+      "calls": 10883207,
+      "D": 123,
+      "time": 4.231578141399998,
+      "sd": 0.09744114614752372,
+      "moves": null,
+      "bytes": 743548
+     }
+    }
+   },
+   "lower": 1931644
+  },
+  {
+   "size": 100000,
+   "V": 100006,
+   "E": 156304,
+   "D": 297,
+   "delta": 4,
+   "reachable": 100000,
+   "cases": {
+    "farthest": {
+     "BFS": {
+      "generated": 312593,
+      "expanded": 99997,
+      "frontier": 410,
+      "stored": 100000,
+      "time": 0.04852348539999411,
+      "sd": 0.001071343525736494,
+      "moves": 297,
+      "bytes": 7869032
+     },
+     "UCS": {
+      "generated": 312585,
+      "expanded": 99994,
+      "frontier": 475,
+      "stored": 99998,
+      "pushes": 110178,
+      "stale": 10179,
+      "time": 0.12979837960000395,
+      "sd": 0.004161158731779461,
+      "moves": 309,
+      "bytes": 15894088
+     }
+    },
+    "sealed": {
+     "BFS": {
+      "generated": 312600,
+      "expanded": 100000,
+      "frontier": 410,
+      "stored": 100000,
+      "time": 0.04522938540000041,
+      "sd": 0.001591366367653637,
+      "moves": null,
+      "bytes": 7869032
+     },
+     "UCS": {
+      "generated": 312600,
+      "expanded": 100000,
+      "frontier": 475,
+      "stored": 100000,
+      "pushes": 110181,
+      "stale": 10181,
+      "time": 0.12707158519999667,
+      "sd": 0.0018242331916322719,
+      "moves": null,
+      "bytes": 15894088
+     }
+    }
+   },
+   "lower": 46779776
+  },
+  {
+   "size": 1000000,
+   "V": 1000006,
+   "E": 1576800,
+   "D": 1067,
+   "delta": 4,
+   "reachable": 1000000,
+   "cases": {
+    "farthest": {
+     "BFS": {
+      "generated": 3153583,
+      "expanded": 999997,
+      "frontier": 1020,
+      "stored": 1000000,
+      "time": 0.5947678148000023,
+      "sd": 0.016870239566755575,
+      "moves": 1067,
+      "bytes": 62924024
+     },
+     "UCS": {
+      "generated": 3153515,
+      "expanded": 999974,
+      "frontier": 1208,
+      "stored": 999983,
+      "pushes": 1103634,
+      "stale": 103650,
+      "time": 1.6335003201999996,
+      "sd": 0.022734859905911717,
+      "moves": 1143,
+      "bytes": 127273352
+     }
+    },
+    "sealed": {
+     "BFS": {
+      "generated": 3153592,
+      "expanded": 1000000,
+      "frontier": 1020,
+      "stored": 1000000,
+      "time": 0.654807601199991,
+      "sd": 0.10191502107446966,
+      "moves": null,
+      "bytes": 62924024
+     },
+     "UCS": {
+      "generated": 3153592,
+      "expanded": 1000000,
+      "frontier": 1208,
+      "stored": 1000000,
+      "pushes": 1103653,
+      "stale": 103653,
+      "time": 1.739131512600005,
+      "sd": 0.08817876557482542,
+      "moves": null,
+      "bytes": 127273352
+     }
+    }
+   },
+   "lower": 1686500160
+  }
+ ],
+ "depth": [
+  {
+   "d": 10,
+   "algo": "BFS",
+   "ball": 286,
+   "generated": 509,
+   "expanded": 166,
+   "frontier": 55,
+   "stored": 221,
+   "time": 0.0002410797999971237,
+   "sd": 2.249602547351867e-05,
+   "moves": 10
+  },
+  {
+   "d": 10,
+   "algo": "UCS",
+   "ball": 286,
+   "generated": 363,
+   "expanded": 114,
+   "frontier": 32,
+   "stored": 141,
+   "pushes": 154,
+   "stale": 9,
+   "time": 0.0002242706000004091,
+   "sd": 8.969995484766028e-06,
+   "moves": 10
+  },
+  {
+   "d": 10,
+   "algo": "IDDFS",
+   "ball": 286,
+   "generated": 1941,
+   "expanded": 633,
+   "frontier": 11,
+   "stored": 11,
+   "calls": 962,
+   "D": 10,
+   "time": 0.0005904467999982898,
+   "sd": 6.839701675556597e-06,
+   "moves": 10
+  },
+  {
+   "d": 20,
+   "algo": "BFS",
+   "ball": 1770,
+   "generated": 4178,
+   "expanded": 1331,
+   "frontier": 210,
+   "stored": 1541,
+   "time": 0.001478897599992024,
+   "sd": 0.0002765232470372574,
+   "moves": 20
+  },
+  {
+   "d": 20,
+   "algo": "UCS",
+   "ball": 1770,
+   "generated": 1702,
+   "expanded": 538,
+   "frontier": 78,
+   "stored": 608,
+   "pushes": 672,
+   "stale": 58,
+   "time": 0.0008773036000036428,
+   "sd": 1.5087646322857643e-05,
+   "moves": 22
+  },
+  {
+   "d": 20,
+   "algo": "IDDFS",
+   "ball": 1770,
+   "generated": 47583,
+   "expanded": 15106,
+   "frontier": 21,
+   "stored": 21,
+   "calls": 19061,
+   "D": 20,
+   "time": 0.008289286000001539,
+   "sd": 0.00020101661475105563,
+   "moves": 20
+  },
+  {
+   "d": 30,
+   "algo": "BFS",
+   "ball": 5170,
+   "generated": 13640,
+   "expanded": 4331,
+   "frontier": 410,
+   "stored": 4741,
+   "time": 0.004467686799989679,
+   "sd": 0.0007059893794651391,
+   "moves": 30
+  },
+  {
+   "d": 30,
+   "algo": "UCS",
+   "ball": 5170,
+   "generated": 4769,
+   "expanded": 1495,
+   "frontier": 158,
+   "stored": 1643,
+   "pushes": 1807,
+   "stale": 154,
+   "time": 0.0022062387999994826,
+   "sd": 9.139494795474549e-05,
+   "moves": 34
+  },
+  {
+   "d": 30,
+   "algo": "IDDFS",
+   "ball": 5170,
+   "generated": 338293,
+   "expanded": 106344,
+   "frontier": 31,
+   "stored": 31,
+   "calls": 124621,
+   "D": 30,
+   "time": 0.05478652280000915,
+   "sd": 0.000771640250887023,
+   "moves": 30
+  },
+  {
+   "d": 40,
+   "algo": "BFS",
+   "ball": 10570,
+   "generated": 29602,
+   "expanded": 9331,
+   "frontier": 610,
+   "stored": 9941,
+   "time": 0.008197318399999176,
+   "sd": 0.0004640993756506043,
+   "moves": 40
+  },
+  {
+   "d": 40,
+   "algo": "UCS",
+   "ball": 10570,
+   "generated": 12002,
+   "expanded": 3734,
+   "frontier": 293,
+   "stored": 3999,
+   "pushes": 4420,
+   "stale": 394,
+   "time": 0.005611896600004229,
+   "sd": 0.000289344670127074,
+   "moves": 44
+  },
+  {
+   "d": 40,
+   "algo": "IDDFS",
+   "ball": 10570,
+   "generated": 1353497,
+   "expanded": 424132,
+   "frontier": 41,
+   "stored": 41,
+   "calls": 477101,
+   "D": 40,
+   "time": 0.2320549680000056,
+   "sd": 0.019251157577605763,
+   "moves": 40
+  },
+  {
+   "d": 60,
+   "algo": "BFS",
+   "ball": 27084,
+   "generated": 80263,
+   "expanded": 25222,
+   "frontier": 966,
+   "stored": 26187,
+   "time": 0.027642522800005054,
+   "sd": 0.005223507956589,
+   "moves": 60
+  },
+  {
+   "d": 60,
+   "algo": "UCS",
+   "ball": 27084,
+   "generated": 24744,
+   "expanded": 7719,
+   "frontier": 446,
+   "stored": 8120,
+   "pushes": 8957,
+   "stale": 797,
+   "time": 0.013040853199998991,
+   "sd": 0.0024024110338557356,
+   "moves": 60
+  },
+  {
+   "d": 60,
+   "algo": "IDDFS",
+   "ball": 27084,
+   "generated": 9088695,
+   "expanded": 2839369,
+   "frontier": 61,
+   "stored": 712,
+   "calls": 3063013,
+   "D": 60,
+   "time": 1.4403908615999967,
+   "sd": 0.048049895599630126,
+   "moves": 60
+  },
+  {
+   "d": 80,
+   "algo": "BFS",
+   "ball": 47000,
+   "generated": 143833,
+   "expanded": 45411,
+   "frontier": 1020,
+   "stored": 46431,
+   "time": 0.0442191714000046,
+   "sd": 0.0019669444824330275,
+   "moves": 80
+  },
+  {
+   "d": 80,
+   "algo": "UCS",
+   "ball": 47000,
+   "generated": 42116,
+   "expanded": 13175,
+   "frontier": 604,
+   "stored": 13708,
+   "pushes": 15150,
+   "stale": 1379,
+   "time": 0.02189642740000295,
+   "sd": 0.0009650058759194777,
+   "moves": 80
+  },
+  {
+   "d": 80,
+   "algo": "IDDFS",
+   "ball": 47000,
+   "generated": 33115403,
+   "expanded": 10347754,
+   "frontier": 81,
+   "stored": 7183,
+   "calls": 10923772,
+   "D": 80,
+   "time": 6.06191968280001,
+   "sd": 1.0038878932782112,
+   "moves": 80
+  },
+  {
+   "d": 100,
+   "algo": "BFS",
+   "ball": 67000,
+   "generated": 207983,
+   "expanded": 65811,
+   "frontier": 1020,
+   "stored": 66830,
+   "time": 0.0679424031999929,
+   "sd": 0.01667415647200407,
+   "moves": 100
+  },
+  {
+   "d": 100,
+   "algo": "UCS",
+   "ball": 67000,
+   "generated": 95780,
+   "expanded": 30214,
+   "frontier": 908,
+   "stored": 31025,
+   "pushes": 34202,
+   "stale": 3097,
+   "time": 0.07577537720000009,
+   "sd": 0.018092040857726442,
+   "moves": 100
+  },
+  {
+   "d": 100,
+   "algo": "IDDFS",
+   "ball": 67000,
+   "generated": 85411053,
+   "expanded": 26736381,
+   "frontier": 101,
+   "stored": 20472,
+   "calls": 27858817,
+   "D": 100,
+   "time": 17.093638918400018,
+   "sd": 2.145235303874293,
+   "moves": 100
+  }
+ ],
+ "fixed_depth": [
+  {
+   "size": 10000,
+   "algo": "BFS",
+   "generated": 8890,
+   "expanded": 2841,
+   "frontier": 105,
+   "stored": 2945,
+   "time": 0.0012933983999971587,
+   "sd": 9.021447738417385e-05,
+   "moves": 40
+  },
+  {
+   "size": 10000,
+   "algo": "UCS",
+   "generated": 7050,
+   "expanded": 2251,
+   "frontier": 117,
+   "stored": 2336,
+   "pushes": 2601,
+   "stale": 253,
+   "time": 0.0018939525999940089,
+   "sd": 6.570641816213193e-05,
+   "moves": 40
+  },
+  {
+   "size": 10000,
+   "algo": "IDDFS",
+   "generated": 632637,
+   "expanded": 198230,
+   "frontier": 41,
+   "stored": 1347,
+   "calls": 218336,
+   "D": 40,
+   "time": 0.08198178520000851,
+   "sd": 0.0015975769058276096,
+   "moves": 40
+  },
+  {
+   "size": 100000,
+   "algo": "BFS",
+   "generated": 19717,
+   "expanded": 6271,
+   "frontier": 365,
+   "stored": 6636,
+   "time": 0.0033470456000031846,
+   "sd": 0.00021848994218741995,
+   "moves": 40
+  },
+  {
+   "size": 100000,
+   "algo": "UCS",
+   "generated": 6262,
+   "expanded": 1981,
+   "frontier": 188,
+   "stored": 2148,
+   "pushes": 2345,
+   "stale": 180,
+   "time": 0.002092436399993858,
+   "sd": 0.00011789049238693175,
+   "moves": 40
+  },
+  {
+   "size": 100000,
+   "algo": "IDDFS",
+   "generated": 1061627,
+   "expanded": 334532,
+   "frontier": 41,
+   "stored": 1259,
+   "calls": 373199,
+   "D": 40,
+   "time": 0.14998794079999697,
+   "sd": 0.0018965408122211566,
+   "moves": 40
+  },
+  {
+   "size": 1000000,
+   "algo": "BFS",
+   "generated": 29602,
+   "expanded": 9331,
+   "frontier": 610,
+   "stored": 9941,
+   "time": 0.009318903200011164,
+   "sd": 0.001837791222397723,
+   "moves": 40
+  },
+  {
+   "size": 1000000,
+   "algo": "UCS",
+   "generated": 12002,
+   "expanded": 3734,
+   "frontier": 293,
+   "stored": 3999,
+   "pushes": 4420,
+   "stale": 394,
+   "time": 0.005623772799998506,
+   "sd": 0.0008237535693114321,
+   "moves": 44
+  },
+  {
+   "size": 1000000,
+   "algo": "IDDFS",
+   "generated": 1353497,
+   "expanded": 424132,
+   "frontier": 41,
+   "stored": 41,
+   "calls": 477101,
+   "D": 40,
+   "time": 0.21848482739999894,
+   "sd": 0.006251689846074745,
+   "moves": 40
+  }
+ ],
+ "gc": [
+  {
+   "algo": "BFS",
+   "gc": true,
+   "time": 1.1503147590000027
+  },
+  {
+   "algo": "BFS",
+   "gc": false,
+   "time": 1.061825284200006
+  },
+  {
+   "algo": "UCS",
+   "gc": true,
+   "time": 2.3523938130000035
+  },
+  {
+   "algo": "UCS",
+   "gc": false,
+   "time": 2.475167749399998
+  }
+ ],
+ "ties": {
+  "BFS": [
+   15146,
+   15148,
+   15146,
+   15147,
+   15146,
+   15148,
+   15149,
+   15148,
+   15147,
+   15148
+  ],
+  "UCS": [
+   14918,
+   14918,
+   14918,
+   14918,
+   14918,
+   14918,
+   14918,
+   14918,
+   14918,
+   14918
+  ],
+  "IDDFS": [
+   3107898,
+   3100691,
+   3142875,
+   3125167,
+   3131028,
+   3004128,
+   3167571,
+   3106914,
+   3073154,
+   3115431
+  ]
+ },
+ "tree": [
+  {
+   "d": 4,
+   "V": 121,
+   "bfs": 120,
+   "bfs_theory": 120,
+   "frontier": 80,
+   "frontier_theory": 80,
+   "iddfs": 179,
+   "iddfs_theory": 179
+  },
+  {
+   "d": 5,
+   "V": 364,
+   "bfs": 363,
+   "bfs_theory": 363,
+   "frontier": 242,
+   "frontier_theory": 242,
+   "iddfs": 543,
+   "iddfs_theory": 543
+  },
+  {
+   "d": 6,
+   "V": 1093,
+   "bfs": 1092,
+   "bfs_theory": 1092,
+   "frontier": 728,
+   "frontier_theory": 728,
+   "iddfs": 1636,
+   "iddfs_theory": 1636
+  },
+  {
+   "d": 7,
+   "V": 3280,
+   "bfs": 3279,
+   "bfs_theory": 3279,
+   "frontier": 2186,
+   "frontier_theory": 2186,
+   "iddfs": 4916,
+   "iddfs_theory": 4916
+  },
+  {
+   "d": 8,
+   "V": 9841,
+   "bfs": 9840,
+   "bfs_theory": 9840,
+   "frontier": 6560,
+   "frontier_theory": 6560,
+   "iddfs": 14757,
+   "iddfs_theory": 14757
+  },
+  {
+   "d": 9,
+   "V": 29524,
+   "bfs": 29523,
+   "bfs_theory": 29523,
+   "frontier": 19682,
+   "frontier_theory": 19682,
+   "iddfs": 44281,
+   "iddfs_theory": 44281
+  },
+  {
+   "d": 10,
+   "V": 88573,
+   "bfs": 88572,
+   "bfs_theory": 88572,
+   "frontier": 59048,
+   "frontier_theory": 59048,
+   "iddfs": 132854,
+   "iddfs_theory": 132854
+  }
+ ]
+}

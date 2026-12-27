@@ -1,0 +1,4 @@
+{'size': 1000, 'BFS': {'moves': 32, 'seconds': 505}, 'UCS': {'moves': 32, 'seconds': 427}}
+{'size': 10000, 'BFS': {'moves': 122, 'seconds': 1452}, 'UCS': {'moves': 132, 'seconds': 1323}}
+{'size': 100000, 'BFS': {'moves': 297, 'seconds': 3488}, 'UCS': {'moves': 309, 'seconds': 3328}}
+{'size': 1000000, 'BFS': {'moves': 1067, 'seconds': 11733}, 'UCS': {'moves': 1143, 'seconds': 11087}}

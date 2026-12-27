@@ -1,0 +1,261 @@
+{
+ "by_size": {
+  "BFS_farthest": {
+   "slope": {
+    "generated": 1.008,
+    "frontier": 0.44,
+    "time": 1.055,
+    "bytes": 1.039
+   },
+   "per_2E": [
+    0.9947,
+    0.9995,
+    1.0,
+    1.0
+   ],
+   "ns_per_exam": [
+    113.4,
+    242.9,
+    155.2,
+    188.6
+   ],
+   "frontier_over_V": [
+    0.05467,
+    0.01049,
+    0.0041,
+    0.00102
+   ],
+   "frontier_over_sqrtV": [
+    1.73,
+    1.05,
+    1.3,
+    1.02
+   ],
+   "bytes_per_node": [
+    56.8,
+    44.4,
+    78.7,
+    62.9
+   ]
+  },
+  "UCS_farthest": {
+   "slope": {
+    "generated": 1.008,
+    "frontier": 0.45,
+    "time": 1.112,
+    "bytes": 1.056
+   },
+   "per_2E": [
+    0.9963,
+    0.9987,
+    0.9999,
+    1.0
+   ],
+   "ns_per_exam": [
+    246.6,
+    356.2,
+    415.2,
+    518.0
+   ],
+   "frontier_over_V": [
+    0.05765,
+    0.01369,
+    0.00475,
+    0.00121
+   ],
+   "frontier_over_sqrtV": [
+    1.83,
+    1.37,
+    1.5,
+    1.21
+   ],
+   "bytes_per_node": [
+    100.9,
+    88.8,
+    158.9,
+    127.3
+   ]
+  },
+  "BFS_sealed": {
+   "slope": {
+    "generated": 1.008,
+    "frontier": 0.44,
+    "time": 1.086,
+    "bytes": 1.039
+   },
+   "per_2E": [
+    0.9973,
+    0.9997,
+    1.0,
+    1.0
+   ],
+   "ns_per_exam": [
+    112.2,
+    151.8,
+    144.7,
+    207.6
+   ],
+   "frontier_over_V": [
+    0.05467,
+    0.01049,
+    0.0041,
+    0.00102
+   ],
+   "frontier_over_sqrtV": [
+    1.73,
+    1.05,
+    1.3,
+    1.02
+   ],
+   "bytes_per_node": [
+    56.8,
+    44.4,
+    78.7,
+    62.9
+   ]
+  },
+  "UCS_sealed": {
+   "slope": {
+    "generated": 1.008,
+    "frontier": 0.45,
+    "time": 1.122,
+    "bytes": 1.056
+   },
+   "per_2E": [
+    0.9973,
+    0.9997,
+    1.0,
+    1.0
+   ],
+   "ns_per_exam": [
+    246.3,
+    328.3,
+    406.5,
+    551.5
+   ],
+   "frontier_over_V": [
+    0.05765,
+    0.01369,
+    0.00475,
+    0.00121
+   ],
+   "frontier_over_sqrtV": [
+    1.83,
+    1.37,
+    1.5,
+    1.21
+   ],
+   "bytes_per_node": [
+    100.9,
+    88.7,
+    158.9,
+    127.3
+   ]
+  }
+ },
+ "depth": {
+  "BFS_d10_40": {
+   "generated": 2.943,
+   "frontier": 1.751,
+   "time": 2.574
+  },
+  "BFS_d40_100": {
+   "generated": 2.142,
+   "frontier": 0.563,
+   "time": 2.284
+  },
+  "UCS_d10_40": {
+   "generated": 2.487,
+   "frontier": 1.573,
+   "time": 2.271
+  },
+  "UCS_d40_100": {
+   "generated": 2.18,
+   "frontier": 1.198,
+   "time": 2.66
+  },
+  "IDDFS_d10_40": {
+   "generated": 4.722,
+   "frontier": 0.948,
+   "time": 4.284
+  },
+  "IDDFS_d40_100": {
+   "generated": 4.534,
+   "frontier": 0.984,
+   "time": 4.713
+  }
+ },
+ "iddfs": [
+  {
+   "size": 1000,
+   "case": "farthest",
+   "generated": 177586,
+   "upper": 1582944,
+   "of_upper": 0.1122,
+   "time": 0.02435125620000065,
+   "ns_per_exam": 137.1
+  },
+  {
+   "size": 1000,
+   "case": "sealed",
+   "generated": 214130,
+   "upper": 1582944,
+   "of_upper": 0.1353,
+   "time": 0.02889013140000003,
+   "ns_per_exam": 134.9,
+   "lower": 51021,
+   "over_lower": 4.2
+  },
+  {
+   "size": 10000,
+   "case": "farthest",
+   "generated": 31767554,
+   "upper": 232833096,
+   "of_upper": 0.1364,
+   "time": 4.376981292799998,
+   "ns_per_exam": 137.8
+  },
+  {
+   "size": 10000,
+   "case": "sealed",
+   "generated": 33419661,
+   "upper": 232833096,
+   "of_upper": 0.1435,
+   "time": 4.231578141399998,
+   "ns_per_exam": 126.6,
+   "lower": 1931644,
+   "over_lower": 17.3
+  },
+  {
+   "size": 100000,
+   "case": "farthest",
+   "generated": 2014133285,
+   "upper": 13833841824,
+   "of_upper": 0.1456,
+   "time": 391.66588241,
+   "ns_per_exam": 194.5
+  }
+ ],
+ "iddfs_slope_V": 2.03,
+ "D_slope_V": 0.496,
+ "upper_slope_V": 1.973,
+ "prediction": {
+  "model": "generated = c * E * D * (D+1)",
+  "c_1000": 0.11218716518082762,
+  "c_10000": 0.13643916842475007,
+  "low": 1551979497.79453,
+  "high": 1887477874.586088,
+  "seconds_low": 213.83406568399295,
+  "seconds_high": 260.0595358281978,
+  "observed": 2014133285,
+  "seconds": 391.66588241,
+  "vs_low": 1.298,
+  "vs_high": 1.067
+ },
+ "extrapolation_1M_not_measured": {
+  "c": 0.1456,
+  "generated": 261621636756.48,
+  "hours_low": 9.4,
+  "hours_high": 14.2
+ }
+}
