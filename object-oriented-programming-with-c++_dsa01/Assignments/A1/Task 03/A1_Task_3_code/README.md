@@ -1,0 +1,32 @@
+# City Smart-Parking Wallet System (DSA0116, C++17)
+
+## Build and run
+    make            # builds parking_demo, parking_tests, evidence
+    make test       # runs the validation suite
+    ./parking_demo
+    ./evidence      # sizeof, <climits>, conversion, drift and timing output
+    make overflow_demo && ./overflow_demo   # shows the int overflow (UBSan)
+
+CMake: `cmake -S . -B build && cmake --build build && ctest --test-dir build`
+
+Requires GCC or Clang (the overflow checks use `__builtin_*_overflow`).
+
+## Layout
+- `include/parking/`, `src/`: Money, Tariff, Session, PricingRule, FeeCalculator, Wallet, ExitGate
+- `apps/`: demo, evidence and overflow programs
+- `tests/`: framework-free C++ tests
+
+## Design decisions
+- Money is `long long` paise; no floating point in any fee or balance path.
+- Rates and limits are written once, in `Tariff.hpp`.
+- Peak windows are half-open, so 11:00 and 21:00 entries are off-peak.
+- The wallet changes only if Rs 100 remains after the fee.
+- New pricing behaviour is added as a `PricingRule` subclass.
+
+## Assumptions (confirm with faculty)
+- EV discount 20%, weekend discount 10% (by entry day), half paisa rounds up.
+- Rule order: surcharge, EV, weekend, permit.
+- A permit makes the fee zero; the Rs 100 minimum still applies at exit.
+
+## Limitations
+No persistence, no concurrent exits on one wallet, no permit expiry or pricing.
