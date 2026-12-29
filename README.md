@@ -21,7 +21,7 @@ This repository is organized by subject and course code to maintain a structured
 
 ### 🧠 Advanced Tech, AI & Data Science
 * **[Artificial Intelligence (CSA17)](./artificial-intelligence-csa17)** - Search algorithms, knowledge representation, and intelligent agent systems.
-* **[Machine Learning (ITA06)](./machine-learning-ita06)** - ML algorithms, model training, and data analysis pipelines.
+* **[Machine Learning (ITA06)](./machine-learning-ita06)** - ML algorithms, model training, data analysis pipelines, and the [Crop Recommendation System (MLP & KNN)](./machine-learning-ita06/Capstone%20Project) capstone project.
 * **[Natural Language Processing (DSA03)](./natural-language-processing-dsa03)** - Text processing, language modeling, and NLP applications.
 * **[Cloud Computing & Big Data Analytics (CSA15)](./cloud-computing-and-big-data-analytics-csa15)** - Distributed computing, cloud architecture, lab experiments, and handling large datasets.
 
