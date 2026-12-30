@@ -1,0 +1,6 @@
+basics.c:48:12:bsearch_rec.constprop	8	static
+basics.c:33:15:power_pos.part.0.constprop	48	static
+basics.c:33:15:power_pos.constprop	16	static
+basics.c:7:12:fact	80	static
+basics.c:59:13:t_fact	32	static
+basics.c:67:5:main	64	static

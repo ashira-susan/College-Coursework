@@ -1,0 +1,7 @@
+N      WHERE        K  MEASURED  FORMULA
+1000   index0       0      1000     1000
+1000   middle     500       500      500
+1000   end       1000         0        0
+10000  index0       0     10000    10000
+10000  middle    5000      5000     5000
+10000  end      10000         0        0

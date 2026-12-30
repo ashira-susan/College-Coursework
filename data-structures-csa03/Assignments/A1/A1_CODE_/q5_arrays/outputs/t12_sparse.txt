@@ -1,0 +1,7 @@
+PCT       T FULL_BYTES TRIPLET_BYTES   FULL_us   TRIPLET_us  SMALLER
+1       100      40000          1212      6.08         0.27  triplet
+5       500      40000          6012      6.07         0.88  triplet
+10     1000      40000         12012      6.06         1.61  triplet
+30     3000      40000         36012      6.09         7.33  triplet
+40     4000      40000         48012      6.07         9.59     full
+break-even t = 3332

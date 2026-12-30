@@ -1,0 +1,53 @@
+n = 1
+  move disk 1: A -> C
+n = 2
+  move disk 1: A -> B
+  move disk 2: A -> C
+  move disk 1: B -> C
+n = 3
+  move disk 1: A -> C
+  move disk 2: A -> B
+  move disk 1: C -> B
+  move disk 3: A -> C
+  move disk 1: B -> A
+  move disk 2: B -> C
+  move disk 1: A -> C
+n = 4
+  move disk 1: A -> B
+  move disk 2: A -> C
+  move disk 1: B -> C
+  move disk 3: A -> B
+  move disk 1: C -> A
+  move disk 2: C -> B
+  move disk 1: A -> B
+  move disk 4: A -> C
+  move disk 1: B -> C
+  move disk 2: B -> A
+  move disk 1: C -> A
+  move disk 3: B -> C
+  move disk 1: A -> B
+  move disk 2: A -> C
+  move disk 1: B -> C
+TABLE
+N       MOVES     2^n-1  MATCH
+1           1         1    yes
+2           3         3    yes
+3           7         7    yes
+4          15        15    yes
+5          31        31    yes
+6          63        63    yes
+7         127       127    yes
+8         255       255    yes
+9         511       511    yes
+10       1023      1023    yes
+11       2047      2047    yes
+12       4095      4095    yes
+13       8191      8191    yes
+14      16383     16383    yes
+15      32767     32767    yes
+16      65535     65535    yes
+17     131071    131071    yes
+18     262143    262143    yes
+19     524287    524287    yes
+20    1048575   1048575    yes
+n=25 moves=33554431 mean_time_ms=84.60 (5 runs)

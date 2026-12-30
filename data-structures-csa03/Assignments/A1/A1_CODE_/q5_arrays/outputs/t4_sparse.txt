@@ -1,0 +1,23 @@
+Triplet form (6 x 8, t=6)
+  row col val
+    0   2   5
+    1   0   7
+    1   6   2
+    3   3   9
+    4   1   4
+    5   7   8
+Full matrix rebuilt from triplets
+  0  0  5  0  0  0  0  0
+  7  0  0  0  0  0  2  0
+  0  0  0  0  0  0  0  0
+  0  0  0  9  0  0  0  0
+  0  4  0  0  0  0  0  0
+  0  0  0  0  0  0  0  8
+Transpose (8 x 6, t=6)
+  row col val
+    0   1   7
+    1   4   4
+    2   0   5
+    3   3   9
+    6   1   2
+    7   5   8

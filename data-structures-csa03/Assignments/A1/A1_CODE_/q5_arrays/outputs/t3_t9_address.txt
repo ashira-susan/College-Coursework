@@ -1,0 +1,18 @@
+Task6 A[-5..10][3..20] base 1000 w 4, A[2][7]
+row-major    1520
+column-major 1284
+Task6 A[0..3][0..4][0..5] base 500 w 2, A[2][3][4]
+row-major    664
+TASK9
+I   J   FORMULA   POINTER   MATCH 
+2   3   40        40        yes   
+2   8   60        60        yes   
+3   6   84        84        yes   
+3   7   88        88        yes   
+3   5   80        80        yes   
+5   4   140       140       yes   
+5   2   132       132       yes   
+2   8   60        60        yes   
+6   5   176       176       yes   
+5   4   140       140       yes   
+mismatches=0

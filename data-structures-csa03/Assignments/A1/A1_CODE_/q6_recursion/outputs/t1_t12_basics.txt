@@ -1,0 +1,16 @@
+fact(0) = 1  calls=1
+fact(1) = 1  calls=1
+fact(4) = 24  calls=4
+fact(20) = 2432902008176640000  calls=20
+fact(21) = OVERFLOW (refused) calls=1
+fact_tail(20) = 2432902008176640000  calls=20
+fact_loop(20) = 2432902008176640000
+gcd(0,0) = 0  calls=1
+gcd(0,5) = 5  calls=2
+gcd(48,18) = 6  calls=4
+power(2,0) = 1  calls=1
+power(2,10) = 1024  calls=5
+power(2,-3) = 0.125  calls=3
+search 44 -> index 5  calls=2
+search 50 (absent) -> -1  calls=4
+search in empty array -> -1  calls=1

@@ -1,0 +1,25 @@
+Array       : Main_Block Library CSE_Block AIDS_Lab Canteen Hostel Auditorium Sports_Hub
+Linked list : Main_Block Library CSE_Block AIDS_Lab Canteen Hostel Auditorium Sports_Hub
+Stack (LIFO): Sports_Hub Auditorium Hostel Canteen AIDS_Lab CSE_Block Library Main_Block
+Queue (FIFO): Main_Block Library CSE_Block AIDS_Lab Canteen Hostel Auditorium Sports_Hub
+
+Adjacency matrix
+0 1 1 0 1 0 0 0   0=Main_Block
+1 0 1 0 0 0 1 0   1=Library
+1 1 0 1 0 0 0 0   2=CSE_Block
+0 0 1 0 1 0 0 0   3=AIDS_Lab
+1 0 0 1 0 1 0 0   4=Canteen
+0 0 0 0 1 0 0 1   5=Hostel
+0 1 0 0 0 0 0 1   6=Auditorium
+0 0 0 0 0 1 1 0   7=Sports_Hub
+Neighbours of CSE_Block: Main_Block Library AIDS_Lab
+
+Department parent array
+index 0  Institute    parent -1
+index 1  Engineering  parent  0
+index 2  Management   parent  0
+index 3  CSE          parent  1
+index 4  AI_DS        parent  1
+index 5  ECE          parent  1
+index 6  MBA          parent  2
+Children of Engineering: CSE AI_DS ECE

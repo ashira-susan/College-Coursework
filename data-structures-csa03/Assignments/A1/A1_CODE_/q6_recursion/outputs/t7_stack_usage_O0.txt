@@ -1,0 +1,9 @@
+basics.c:7:12:fact	48	static
+basics.c:18:27:fact_tail	32	static
+basics.c:24:27:fact_loop	16	static
+basics.c:31:12:gcd	32	static
+basics.c:33:15:power_pos	48	static
+basics.c:42:15:power	32	static
+basics.c:48:12:bsearch_rec	64	static
+basics.c:59:13:t_fact	48	static
+basics.c:67:5:main	96	static

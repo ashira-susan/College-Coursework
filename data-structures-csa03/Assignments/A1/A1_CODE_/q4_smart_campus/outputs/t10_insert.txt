@@ -1,0 +1,7 @@
+N      WHERE   ARRAY_SHIFTS  LIST_HOPS
+1000   front           1000          0
+1000   middle           500        499
+1000   end                0        999
+10000  front          10000          0
+10000  middle          5000       4999
+10000  end                0       9999

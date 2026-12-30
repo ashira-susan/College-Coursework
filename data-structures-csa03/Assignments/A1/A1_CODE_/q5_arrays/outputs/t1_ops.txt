@@ -1,0 +1,7 @@
+waiting list           [11 22 33 44 55 66 77]
+insert 99 at index 2   [11 22 99 33 44 55 66 77]  shifts=5
+delete at index 4      [11 22 99 33 55 66 77]  shifts=3
+linear search 99 -> index 2
+linear search 500 -> index -1
+reversed in place      [77 66 55 33 99 22 11]  swaps=3
+insert at index 40 -> -1 (rejected)
