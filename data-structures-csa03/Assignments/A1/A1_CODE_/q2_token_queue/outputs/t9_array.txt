@@ -1,0 +1,12 @@
+OP         RESULT     FRONT REAR SIZE
+ENQ_101    ok             0    0    1
+ENQ_102    ok             0    1    2
+ENQ_103    ok             0    2    3
+ENQ_104    ok             0    3    4
+ENQ_105    ok             0    4    5
+ENQ_106    FULL           0    4    5
+DEQ        101            1    4    4
+DEQ        102            2    4    3
+ENQ_106    ok             2    0    4
+ENQ_107    ok             2    1    5
+DEQ        103            3    1    4

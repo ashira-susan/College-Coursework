@@ -1,0 +1,3 @@
+IMPL         PAIRS    MEAN_ms ns_PER_PAIR
+list        100000      1.375      13.75
+list       1000000     13.697      13.70

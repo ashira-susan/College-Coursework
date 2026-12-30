@@ -1,0 +1,7 @@
+OP         RESULT     FRONT REAR SIZE
+ENQ_1      ok             0    0    1
+ENQ_2      FULL           0    0    1
+DEQ        1              0   -1    0
+ENQ_3      ok             0    0    1
+DEQ        3              0   -1    0
+DEQ        EMPTY          0   -1    0

@@ -1,0 +1,15 @@
+ADT Queue of integer tokens (first in, first out), capacity N >= 1.
+
+Create(N)      pre : N >= 1
+               post: returns an empty queue with Size = 0
+Enqueue(q, x)  pre : not IsFull(q)
+               post: x is the last element, Size increases by 1;
+                     if full, returns Q_FULL and q is unchanged
+Dequeue(q)     pre : not IsEmpty(q)
+               post: the oldest element is removed and returned, Size
+                     decreases by 1; if empty, returns Q_EMPTY
+Front(q)       pre : not IsEmpty(q)
+               post: returns the oldest element, q is unchanged
+IsEmpty(q)     pre : q exists      post: true iff Size(q) = 0
+IsFull(q)      pre : q exists      post: true iff Size(q) = N
+Size(q)        pre : q exists      post: number of elements, 0..N

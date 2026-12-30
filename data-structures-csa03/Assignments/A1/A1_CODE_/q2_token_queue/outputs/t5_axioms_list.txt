@@ -1,0 +1,4 @@
+A1 IsEmpty(Create()) = true                      PASS
+A2 IsEmpty(Enqueue(q,x)) = false                 PASS
+A3 Front(Enqueue(Create(),x)) = x                PASS
+A4 Front(Enqueue(q,x)) = Front(q), q non-empty   PASS
