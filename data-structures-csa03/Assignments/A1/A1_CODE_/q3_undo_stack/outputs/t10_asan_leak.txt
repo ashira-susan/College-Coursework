@@ -1,0 +1,23 @@
+
+=================================================================
+==2967==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 24 byte(s) in 1 object(s) allocated from:
+    #0 0x7f0de86fd9c7 in malloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:69
+    #1 0x55c631a50994 in st_create q3_undo_stack/stack.c:19
+    #2 0x55c631a504a2 in main q3_undo_stack/main.c:8
+    #3 0x7f0de822a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f0de822a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55c631a502c4 in _start (q3_undo_stack/editor_leak+0x22c4) (BuildId: 35d2249b3e76612104f0b4ef72665d919ebee1df)
+
+Indirect leak of 32768 byte(s) in 1 object(s) allocated from:
+    #0 0x7f0de86fc778 in realloc ../../../../src/libsanitizer/asan/asan_malloc_linux.cpp:85
+    #1 0x55c631a50b4e in grow q3_undo_stack/stack.c:38
+    #2 0x55c631a50cc9 in st_push q3_undo_stack/stack.c:51
+    #3 0x55c631a506c6 in main q3_undo_stack/main.c:20
+    #4 0x7f0de822a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #5 0x7f0de822a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #6 0x55c631a502c4 in _start (q3_undo_stack/editor_leak+0x22c4) (BuildId: 35d2249b3e76612104f0b4ef72665d919ebee1df)
+
+SUMMARY: AddressSanitizer: 32792 byte(s) leaked in 2 allocation(s).
+exit status: 1

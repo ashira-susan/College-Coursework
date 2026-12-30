@@ -1,0 +1,4 @@
+bad.c: In function 'main':
+bad.c:7:18: error: invalid use of incomplete typedef 'Stack'
+    7 |     return (int)s->top;
+      |                  ^~

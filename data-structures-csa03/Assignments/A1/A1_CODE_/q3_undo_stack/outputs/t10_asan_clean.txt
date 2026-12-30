@@ -1,0 +1,14 @@
+ACTIONS      SIZE      TOP
+1000          795      746
+2000         1576      836
+3000         2372      786
+4000         3180      416
+5000         3974      960
+6000         4827      969
+7000         5577      402
+8000         6324      342
+9000         7110      325
+10000        7862      209
+Pushes=10000  Undo_requested=2138  Successful_pops=2138
+Final_size=7862  Pushes-Pops=7862  Check=OK
+exit status: 0
