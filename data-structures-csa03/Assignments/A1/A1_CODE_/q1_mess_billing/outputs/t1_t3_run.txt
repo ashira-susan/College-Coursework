@@ -1,0 +1,34 @@
+Line 11 rejected: missing or non-numeric field
+Records read: 11, lines rejected: 1
+ID     NAME       MEAL QTY    RATE
+101    Anu        B      1   35.00
+102    Bharath    L      2   60.00
+103    Chitra     D      1   50.00
+101    Anu        L      1   60.00
+104    Dev        B      2   35.00
+102    Bharath    D      1   50.00
+105    Esha       L      1   60.00
+103    Chitra     B      1   35.00
+104    Dev        L      3   60.00
+101    Anu        D      2   50.00
+106    Farah      L      1   60.00
+
+-- Bills (array of structures) --
+ID     NAME           TOTAL
+101    Anu           195.00
+102    Bharath       170.00
+103    Chitra         85.00
+104    Dev           250.00
+105    Esha           60.00
+106    Farah          60.00
+Highest bill: Dev (104) Rs 250.00
+
+-- Bills (parallel arrays) --
+ID     NAME           TOTAL
+101    Anu           195.00
+102    Bharath       170.00
+103    Chitra         85.00
+104    Dev           250.00
+105    Esha           60.00
+106    Farah          60.00
+Highest bill: Dev (104) Rs 250.00

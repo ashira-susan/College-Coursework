@@ -1,0 +1,12 @@
+101 Anu B 1 35.00
+102 Bharath L 2 60.00
+103 Chitra D 1 50.00
+101 Anu L 1 60.00
+104 Dev B 2 35.00
+102 Bharath D 1 50.00
+105 Esha L 1 60.00
+103 Chitra B 1 35.00
+104 Dev L 3 60.00
+101 Anu D 2 50.00
+105 Esha D 1
+106 Farah L 1 60.00

@@ -1,0 +1,2 @@
+sizeof(char)=1 int=4 float=4 double=8 MealRecord=48
+offsetof: id=0 name=4 meal=34 qty=36 rate=40

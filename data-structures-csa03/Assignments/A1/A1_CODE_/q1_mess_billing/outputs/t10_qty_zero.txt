@@ -1,0 +1,13 @@
+Records read: 1, lines rejected: 0
+ID     NAME       MEAL QTY    RATE
+101    Anu        B      0   35.00
+
+-- Bills (array of structures) --
+ID     NAME           TOTAL
+101    Anu             0.00
+Highest bill: Anu (101) Rs 0.00
+
+-- Bills (parallel arrays) --
+ID     NAME           TOTAL
+101    Anu             0.00
+Highest bill: Anu (101) Rs 0.00

@@ -1,0 +1,5 @@
+LAYOUT    MEMBER_ORDER             SIZEOF PADDING
+Original  id,name,meal,qty,rate        48       1
+OrderA    meal,rate,id,name,qty        56       9
+OrderB    name,rate,meal,id,qty        56       9
+OrderC    rate,id,qty,name,meal        48       1

@@ -1,0 +1,9 @@
+Line 1 rejected: negative rate
+Records read: 0, lines rejected: 1
+ID     NAME       MEAL QTY    RATE
+
+-- Bills (array of structures) --
+No bills: there are no valid records.
+
+-- Bills (parallel arrays) --
+No bills: there are no valid records.
