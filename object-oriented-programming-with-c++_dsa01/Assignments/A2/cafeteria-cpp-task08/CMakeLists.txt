@@ -1,0 +1,38 @@
+cmake_minimum_required(VERSION 3.14)
+project(Cafeteria CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+add_library(cafeteria src/order.cpp src/billing.cpp src/tokens.cpp)
+target_include_directories(cafeteria PUBLIC include)
+
+add_executable(cafeteria_demo apps/main.cpp)
+add_executable(load_test apps/load_test.cpp)
+add_executable(define_before_use apps/define_before_use.cpp)
+add_executable(cafeteria_tests tests/test_cafeteria.cpp)
+target_link_libraries(cafeteria_demo cafeteria)
+target_link_libraries(load_test cafeteria)
+target_link_libraries(cafeteria_tests cafeteria)
+
+enable_testing()
+add_test(NAME cafeteria_tests COMMAND cafeteria_tests)
+
+add_executable(priciest_ref apps/priciest_ref.cpp)
+add_executable(three_returns apps/three_returns.cpp)
+add_executable(priciest_tests tests/test_priciest.cpp)
+add_test(NAME priciest_tests COMMAND priciest_tests)
+
+add_executable(predict_overload apps/predict_overload.cpp)
+add_executable(overload_rules apps/overload_rules.cpp)
+add_executable(alternatives apps/alternatives.cpp)
+add_executable(overload_tests tests/test_overload.cpp)
+target_link_libraries(overload_tests cafeteria)
+add_test(NAME overload_tests COMMAND overload_tests)
+
+add_executable(array_demo apps/array_demo.cpp)
+target_link_libraries(array_demo cafeteria)
+add_executable(container_compare apps/container_compare.cpp)
+target_include_directories(container_compare PRIVATE include)
+add_executable(array_tests tests/test_array.cpp)
+target_include_directories(array_tests PRIVATE include)
+add_test(NAME array_tests COMMAND array_tests)
